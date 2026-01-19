@@ -1,0 +1,19 @@
+# .NET
+bin/
+obj/
+
+# User-specific
+*.user
+*.suo
+*.rsuser
+
+# EF Core
+Migrations/*.Designer.cs
+
+# Secrets
+appsettings.Development.json
+appsettings.json
+
+# OS
+.DS_Store
+Thumbs.db
